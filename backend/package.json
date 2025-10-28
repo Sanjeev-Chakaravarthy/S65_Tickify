@@ -1,7 +1,7 @@
 {
   "name": "s65_tickify",
   "version": "1.0.0",
-  "description": "<h1 align=\"center\"> 🚀 Tickify ✅! </h1>",
+  "description": "<h1 align=\"center\"> \ud83d\ude80 Tickify \u2705! </h1>",
   "homepage": "https://github.com/kalviumcommunity/S65_Tickify#readme",
   "bugs": {
     "url": "https://github.com/kalviumcommunity/S65_Tickify/issues"
@@ -16,7 +16,7 @@
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon server.js"
+    "start": "node init && nodemon server.js"
   },
   "dependencies": {
     "bcrypt": "^5.1.1",
